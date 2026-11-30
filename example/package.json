@@ -10,7 +10,7 @@
     "build:ios": "react-native build-ios --mode Debug"
   },
   "dependencies": {
-    "react": "19.2.4",
+    "react": "19.3.1",
     "react-native": "0.84.1",
     "react-native-safe-area-context": "^5.11.0"
   },
@@ -26,7 +26,7 @@
     "@react-native/gradle-plugin": "0.84.1",
     "@react-native/metro-config": "0.84.1",
     "@react-native/typescript-config": "0.84.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "react-native-builder-bob": "^0.44.1",
     "react-native-monorepo-config": "^0.3.5"
   },
