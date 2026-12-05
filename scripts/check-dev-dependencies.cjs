@@ -141,13 +141,16 @@ test('minimatch bounds globparts amplification and large-set preprocessing', () 
       '-e',
       `
     const { Minimatch } = require(${JSON.stringify(typedoc.resolve('minimatch'))});
-    const expanded = new Minimatch(Array(10).fill('**/../a/b').join('/'), {
-      optimizationLevel: 2, braceExpandMax: 64,
-    });
+    require('node:assert/strict').throws(() =>
+      new Minimatch(Array(10).fill('**/../a/b').join('/'), {
+        optimizationLevel: 2, braceExpandMax: 64,
+      }),
+      { name: 'RangeError', message: /too many patterns/ }
+    );
     const large = new Minimatch('{x,*}/{0..999}', { optimizationLevel: 2 });
     const ordinary = new Minimatch('**/../a/b/**/../c/d', { optimizationLevel: 2 });
     console.log(JSON.stringify({
-      expanded: expanded.set.length, large: large.set.length,
+      large: [large.match('x/0'), large.match('other/999'), large.match('x/1000')],
       ordinary: [ordinary.match('../a/b/../c/d'), ordinary.match('x/a/b/y/c/d')],
       hidden: large.match('.hidden/5'),
     }));
@@ -156,8 +159,7 @@ test('minimatch bounds globparts amplification and large-set preprocessing', () 
     { encoding: 'utf8', timeout: 5000 }
   );
   assert.deepEqual(JSON.parse(output), {
-    expanded: 64,
-    large: 2000,
+    large: [true, true, false],
     ordinary: [true, true],
     hidden: false,
   });
