@@ -29,8 +29,8 @@ importers:
   .:
     dependencies:
       '@babel/runtime':
-        specifier: ^7.29.10
-        version: 7.29.10
+        specifier: ^8.1.0
+        version: 8.1.5
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -124,8 +124,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.17)
       '@babel/runtime':
-        specifier: ^7.29.10
-        version: 7.29.10
+        specifier: ^8.1.0
+        version: 8.1.5
       '@react-native-community/cli':
         specifier: 20.2.0
         version: 20.2.0(typescript@6.0.3)
@@ -1305,6 +1305,12 @@ packages:
         integrity: sha512-NpugTzbKgGrNe45Ui32cN8vCFFMxVtP/9rtfwv0nP5FRDAjvYBxJcLVpYA9mr1jxP6cnIT7x9LUzuDTbWYYNRA==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/runtime@8.1.5':
+    resolution:
+      {
+        integrity: sha512-XR0q8unX25uRjgbf0N34x/Tn8KCOkRnipHql9RNQZZ9pAgkmrps/C/sdnKPeNj9jIXQjE/cwQOBXRXB8b/LtRA==,
+      }
 
   '@babel/template@7.29.17':
     resolution:
@@ -9245,6 +9251,8 @@ snapshots:
       - supports-color
 
   '@babel/runtime@7.29.10': {}
+
+  '@babel/runtime@8.1.5': {}
 
   '@babel/template@7.29.17':
     dependencies:
