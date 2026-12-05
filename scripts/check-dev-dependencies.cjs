@@ -22,10 +22,17 @@ const jestConfig = from(from(from(root, 'jest'), '@jest/core'), 'jest-config');
 const merge = jestConfig('deepmerge');
 const typedoc = from(root, 'typedoc');
 const reactNative = from(root, 'react-native');
-const cli = from(
-  createRequire(join(__dirname, '../example/package.json')),
-  '@react-native-community/cli'
-);
+const exampleRoot = join(__dirname, '../example');
+const example = createRequire(join(exampleRoot, 'package.json'));
+const cli = from(example, '@react-native-community/cli');
+
+test('the example Babel core transforms App.tsx with its React Native preset', () => {
+  const babel = example('@babel/core');
+  const result = babel.transformFileSync(join(exampleRoot, 'src/App.tsx'), {
+    cwd: exampleRoot,
+  });
+  assert.ok(result.code.length > 0);
+});
 
 test('deepmerge blocks prototype poisoning from target and source shapes', () => {
   const payload = () => JSON.parse('{"__proto__":{"injected":true},"safe":1}');
