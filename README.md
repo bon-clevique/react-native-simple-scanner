@@ -10,7 +10,7 @@ A lightweight and simple barcode/QR code scanner for React Native with Fabric Vi
 ## Features
 
 - 🚀 **Lightweight**: Bundle size <2MB
-- 📱 **iOS Support**: iOS 14+ (Android coming in Phase 2)
+- 📱 **iOS Support**: iOS 15.1+ with the React Native 0.84.1 development baseline (Android coming in Phase 2)
 - 🔧 **Simple API**: Easy to use, minimal setup
 - 🎯 **TypeScript**: Full TypeScript support with strict mode
 - ⚡ **Fabric View**: React Native new architecture support
@@ -180,7 +180,7 @@ export default function App() {
       setPermissionStatus(status);
       setLoading(false);
 
-      if (status === 'not-determined') {
+      if (status !== 'granted') {
         const granted = await requestCameraPermission();
         setPermissionStatus(granted ? 'granted' : 'denied');
       }
@@ -386,13 +386,7 @@ Main component for scanning barcodes.
 
 ```typescript
 type BarcodeType =
-  | 'qr'
-  | 'ean13'
-  | 'ean8'
-  | 'code128'
-  | 'upc-a'
-  | 'upc-e'
-  | 'code-39';
+  'qr' | 'ean13' | 'ean8' | 'code128' | 'upc-a' | 'upc-e' | 'code-39';
 ```
 
 #### `BarcodeResult`
@@ -448,6 +442,8 @@ type CameraStatus = 'initializing' | 'ready' | 'error' | 'permission-required';
 #### `checkCameraPermission()`
 
 Check current camera permission status without prompting the user.
+
+On Android this returns `granted` or `denied`; `denied` also includes permission that has never been requested. Call `requestCameraPermission()` before mounting the scanner when access is not granted. A rejected request (including “never ask again”) resolves to `false`; users can grant access later in system settings. The iOS statuses remain unchanged.
 
 ```typescript
 import { checkCameraPermission } from 'react-native-simple-scanner';
@@ -509,9 +505,24 @@ describe('ScannerScreen', () => {
 
 ## Requirements
 
-- React Native >= 0.72.0
-- iOS >= 14.0
-- TypeScript >= 4.8 (recommended)
+- The development and native-build baseline is React Native 0.84.1 with React 19.2.4 and the New Architecture (Fabric).
+- With this baseline, iOS >= 15.1 and Xcode >= 16.1 are required by React Native. The podspec uses React Native's `min_ios_version_supported`, so the minimum follows the host app's React Native version.
+- Node.js must satisfy `^22.23.4 || ^24.22.1 || ^26.12.1`. These floors include the [October 2026 Node.js security fixes](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases), including the eMudhra CA update. Development and CI are pinned to Node.js 24.22.3 in `.nvmrc` and both `.tool-versions` files. This repository enables `engine-strict` to reject incompatible Node.js versions during dependency installation; consumers receive the published `engines.node` requirement, whose enforcement depends on their package-manager settings.
+- Android remains experimental: minimum SDK 24, compile SDK >= 36, AGP >= 8.9.1, and JDK 17. CameraX is pinned consistently to 1.6.2 and the bundled ML Kit barcode model to 17.3.0. Permission helpers use `PermissionsAndroid`. `isScanning={false}` pauses detection while keeping the preview, and `barcodeTypes={[]}` disables detection. Backgrounding or detaching the view releases its own camera use cases; resuming or reattaching restores the selected formats and flash setting. Android readiness and error callbacks follow native camera state.
+- TypeScript 5.9 is used for validation. Older React Native and TypeScript versions are not covered by the current checks.
+
+The wildcard peer dependencies allow host apps to choose their React and React Native versions; they do not guarantee compatibility with every version. A successful typecheck or Codegen run does not verify camera capture or barcode recognition on a device.
+
+The Node.js floors are a security baseline checked on 2026-11-01, not a guarantee against future vulnerabilities. When a later security release arrives, update the affected `engines.node` floors in both package manifests and the development pins together. Dependency audits do not check the Node.js executable itself.
+
+### Compatibility checks (2026-11-02)
+
+| React Native / React       | Checks                                                                                                                                                                             |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0.84.1 / 19.2.4            | Library build, typecheck, JS and Android lifecycle unit tests, Android Release build, iOS Simulator build, iOS and Android Codegen                                                 |
+| 0.88.1 / official template | Packed-package consumer typecheck with TypeScript 6 and `skipLibCheck: true`, Android Release build and lifecycle unit tests, iOS Simulator Release build, iOS and Android Codegen |
+
+The RN 0.88.1 iPhone Release build was also checked on an iPhone 16 Pro: preview, QR/EAN-13/EAN-8/Code 128 results and torch switching were confirmed. Android camera preview, recognition, torch and device-specific lifecycle behavior have **not** been verified on hardware; code review, unit tests and successful native builds do not establish those results. With `skipLibCheck: false`, RN 0.88.1 reports errors in its own generated declarations; the scanner's declarations resolve without private React Native imports.
 
 ## Troubleshooting
 
@@ -560,8 +571,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4?s=100" width="100px;" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4?s=100" width="100px;" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=bon-clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4&size=100" width="100px" height="100px" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4&size=100" width="100px" height="100px" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=bon-clevique" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
