@@ -12,10 +12,10 @@
   "dependencies": {
     "react": "19.2.4",
     "react-native": "0.84.1",
-    "react-native-safe-area-context": "^5.11.0"
+    "react-native-safe-area-context": "^5.11.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.7",
+    "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.29.7",
     "@babel/runtime": "^8.1.0",
     "@react-native-community/cli": "20.2.0",
@@ -28,7 +28,7 @@
     "@react-native/typescript-config": "0.84.1",
     "@types/react": "^19.3.0",
     "react-native-builder-bob": "^0.44.1",
-    "react-native-monorepo-config": "^0.3.5"
+    "react-native-monorepo-config": "^0.4.0"
   },
   "engines": {
     "node": "^22.23.4 || ^24.22.1 || ^26.12.1"
