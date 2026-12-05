@@ -6239,10 +6239,10 @@ packages:
       }
     engines: { node: '>=18' }
 
-  npm@11.21.1:
+  npm@11.21.3:
     resolution:
       {
-        integrity: sha512-YTzL6QBEJXyHcTu0JiUc7RKMp+mzlJtl7rGLmERaXUQeFHIMc9atdr6G9M9C8vDWbv40epoTQAzNL2/PtZVDhQ==,
+        integrity: sha512-5Cf+jE+XctbhH/zjOOqXC+ity7eec/Tkk4Ql38tf6w+1htp2wYPHmE4c1R1Es3DY227Ac14+SLrlYJwkBicbTg==,
       }
     engines: { node: ^20.17.0 || >=22.9.0 }
     hasBin: true
@@ -10141,7 +10141,7 @@ snapshots:
       lodash-es: 4.18.1
       nerf-dart: 1.0.0
       normalize-url: 9.0.1
-      npm: 11.21.1
+      npm: 11.21.3
       rc: 1.2.8
       read-pkg: 10.1.0
       registry-auth-token: 5.1.1
@@ -12733,7 +12733,7 @@ snapshots:
       path-key: 4.0.0
       unicorn-magic: 0.3.0
 
-  npm@11.21.1: {}
+  npm@11.21.3: {}
 
   nullthrows@1.1.1: {}
 
