@@ -49,13 +49,13 @@ importers:
         version: 11.2.0(size-limit@11.2.0)
       '@testing-library/react-native':
         specifier: ^13.3.3
-        version: 13.3.3(jest@30.5.2(@types/node@26.6.6))(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react-test-renderer@19.2.4(react@19.2.4))(react@19.2.4)
+        version: 13.3.3(jest@30.5.2(@types/node@26.6.6))(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react-test-renderer@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       del-cli:
         specifier: ^7.0.0
         version: 7.0.0
@@ -78,17 +78,17 @@ importers:
         specifier: ^3.9.10
         version: 3.9.10
       react:
-        specifier: 19.2.4
-        version: 19.2.4
+        specifier: 19.3.1
+        version: 19.3.1
       react-native:
         specifier: 0.84.1
-        version: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4)
+        version: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1)
       react-native-builder-bob:
         specifier: ^0.44.1
         version: 0.44.1
       react-test-renderer:
-        specifier: 19.2.4
-        version: 19.2.4(react@19.2.4)
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
       semantic-release:
         specifier: 25.0.9
         version: 25.0.9(typescript@6.0.3)
@@ -108,14 +108,14 @@ importers:
   example:
     dependencies:
       react:
-        specifier: 19.2.4
-        version: 19.2.4
+        specifier: 19.3.1
+        version: 19.3.1
       react-native:
         specifier: 0.84.1
-        version: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4)
+        version: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1)
       react-native-safe-area-context:
         specifier: ^5.11.1
-        version: 5.11.1(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4)
+        version: 5.11.1(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@babel/core':
         specifier: ^7.29.17
@@ -151,8 +151,8 @@ importers:
         specifier: 0.84.1
         version: 0.84.1
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       react-native-builder-bob:
         specifier: ^0.44.1
         version: 0.44.1
@@ -2770,10 +2770,10 @@ packages:
         integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==,
       }
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     resolution:
       {
-        integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==,
+        integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==,
       }
 
   '@types/stack-utils@2.0.3':
@@ -6995,18 +6995,18 @@ packages:
       }
     engines: { node: '>=0.10.0' }
 
-  react-test-renderer@19.2.4:
+  react-test-renderer@19.3.1:
     resolution:
       {
-        integrity: sha512-Ttl5D7Rnmi6JGMUpri4UjB4BAN0FPs4yRDnu2XSsigCWOLm11o8GwRlVsh27ER+4WFqsGtrBuuv5zumUaRCmKw==,
+        integrity: sha512-YcNewwmnZMd0wTb2nkb4hQ58NmX/u1hW2OJsNpen8CnV+jNkmEjYd1R6wJrOMSgb8bIF5HAJv4iL+S3PwNptOA==,
       }
     peerDependencies:
-      react: ^19.2.4
+      react: ^19.3.1
 
-  react@19.2.4:
+  react@19.3.1:
     resolution:
       {
-        integrity: sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ==,
+        integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==,
       }
     engines: { node: '>=0.10.0' }
 
@@ -7208,6 +7208,12 @@ packages:
     resolution:
       {
         integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==,
+      }
+
+  scheduler@0.28.0:
+    resolution:
+      {
+        integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==,
       }
 
   semantic-release@25.0.9:
@@ -10151,14 +10157,14 @@ snapshots:
 
   '@react-native/typescript-config@0.84.1': {}
 
-  '@react-native/virtualized-lists@0.84.1(@types/react@19.3.0)(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4)':
+  '@react-native/virtualized-lists@0.84.1(@types/react@19.3.3)(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)':
     dependencies:
       invariant: 2.2.4
       nullthrows: 1.1.1
-      react: 19.2.4
-      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4)
+      react: 19.3.1
+      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@sec-ant/readable-stream@0.4.1': {}
 
@@ -10326,14 +10332,14 @@ snapshots:
 
   '@stackline/deepmerge@1.1.0': {}
 
-  '@testing-library/react-native@13.3.3(jest@30.5.2(@types/node@26.6.6))(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react-test-renderer@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@testing-library/react-native@13.3.3(jest@30.5.2(@types/node@26.6.6))(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react-test-renderer@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       jest-matcher-utils: 30.5.2
       picocolors: 1.1.1
       pretty-format: 30.5.1
-      react: 19.2.4
-      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4)
-      react-test-renderer: 19.2.4(react@19.2.4)
+      react: 19.3.1
+      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1)
+      react-test-renderer: 19.3.1(react@19.3.1)
       redent: 3.0.0
     optionalDependencies:
       jest: 30.5.2(@types/node@26.6.6)
@@ -10398,7 +10404,7 @@ snapshots:
 
   '@types/normalize-package-data@2.4.4': {}
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -13119,12 +13125,12 @@ snapshots:
       escape-string-regexp: 5.0.0
       fast-glob: 3.3.3
 
-  react-native-safe-area-context@5.11.1(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4):
+  react-native-safe-area-context@5.11.1(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react@19.3.1):
     dependencies:
-      react: 19.2.4
-      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4)
+      react: 19.3.1
+      react-native: 0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1)
 
-  react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4):
+  react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@jest/create-cache-key-function': 29.7.0
       '@react-native/assets-registry': 0.84.1
@@ -13133,7 +13139,7 @@ snapshots:
       '@react-native/gradle-plugin': 0.84.1
       '@react-native/js-polyfills': 0.84.1
       '@react-native/normalize-colors': 0.84.1
-      '@react-native/virtualized-lists': 0.84.1(@types/react@19.3.0)(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4)
+      '@react-native/virtualized-lists': 0.84.1(@types/react@19.3.3)(react-native@0.84.1(@babel/core@7.29.17)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.17))(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
       abort-controller: 3.0.0
       anser: 1.4.10
       ansi-regex: 5.0.1
@@ -13151,7 +13157,7 @@ snapshots:
       nullthrows: 1.1.1
       pretty-format: 29.7.0
       promise: 8.3.0
-      react: 19.2.4
+      react: 19.3.1
       react-devtools-core: 6.1.5
       react-refresh: 0.14.2
       regenerator-runtime: 0.13.11
@@ -13163,7 +13169,7 @@ snapshots:
       ws: 7.5.14
       yargs: 17.7.3
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
     transitivePeerDependencies:
       - '@babel/core'
       - '@react-native-community/cli'
@@ -13174,13 +13180,13 @@ snapshots:
 
   react-refresh@0.14.2: {}
 
-  react-test-renderer@19.2.4(react@19.2.4):
+  react-test-renderer@19.3.1(react@19.3.1):
     dependencies:
-      react: 19.2.4
+      react: 19.3.1
       react-is: 19.3.1
-      scheduler: 0.27.0
+      scheduler: 0.28.0
 
-  react@19.2.4: {}
+  react@19.3.1: {}
 
   read-package-up@11.0.0:
     dependencies:
@@ -13304,6 +13310,8 @@ snapshots:
   safer-buffer@2.1.2: {}
 
   scheduler@0.27.0: {}
+
+  scheduler@0.28.0: {}
 
   semantic-release@25.0.9(typescript@6.0.3):
     dependencies:
