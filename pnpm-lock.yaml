@@ -114,8 +114,8 @@ importers:
         specifier: 0.84.1
         version: 0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4)
       react-native-safe-area-context:
-        specifier: ^5.11.0
-        version: 5.11.0(react-native@0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4)
+        specifier: ^5.11.1
+        version: 5.11.1(react-native@0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4)
     devDependencies:
       '@babel/core':
         specifier: ^7.29.7
@@ -157,8 +157,8 @@ importers:
         specifier: ^0.44.1
         version: 0.44.1
       react-native-monorepo-config:
-        specifier: ^0.3.5
-        version: 0.3.5
+        specifier: ^0.4.0
+        version: 0.4.0
 
 packages:
   '@actions/core@3.0.1':
@@ -6852,16 +6852,16 @@ packages:
     engines: { node: ^22.22.2 || ^24.15.0 || >= 26.0.0 }
     hasBin: true
 
-  react-native-monorepo-config@0.3.5:
+  react-native-monorepo-config@0.4.0:
     resolution:
       {
-        integrity: sha512-Xdu7k0s4V2FHn2OGnlr3D22Dgt5ij0ek9yzloPoLkHh3rL/jUQbPrawieKsAbkqoenv/7pfPJwMlPT27bvN1fg==,
+        integrity: sha512-TsUsysuqfw/sZ5yF9VDnd+7S6yThmaTjt1ZCKPeMyJfI34UBd9oRTrUHVqyonRQ8PtAdjWta2Dn6npW+UIYWiw==,
       }
 
-  react-native-safe-area-context@5.11.0:
+  react-native-safe-area-context@5.11.1:
     resolution:
       {
-        integrity: sha512-+QuWQSFt9N+GXg9SEGvB+nG1FdjDd8cTTNcNxZBARu5T0n490VsoRm7CsMkEkjY0mneA342LTpkqgOKxpt5tOQ==,
+        integrity: sha512-yCltXXwhwp42vMqfhAsH5BWgAysbLNgwfn3PDwNpOn/CgwfM+eMWgScZIbHbMzJYNLi5bKJEOIUEG4RwKNiECA==,
       }
     peerDependencies:
       react: '*'
@@ -13030,12 +13030,12 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  react-native-monorepo-config@0.3.5:
+  react-native-monorepo-config@0.4.0:
     dependencies:
       escape-string-regexp: 5.0.0
       fast-glob: 3.3.3
 
-  react-native-safe-area-context@5.11.0(react-native@0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4):
+  react-native-safe-area-context@5.11.1(react-native@0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4))(react@19.2.4):
     dependencies:
       react: 19.2.4
       react-native: 0.84.1(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@6.0.3))(@react-native/metro-config@0.84.1(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.2.4)
